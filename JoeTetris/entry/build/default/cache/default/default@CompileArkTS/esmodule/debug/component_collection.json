@@ -1,0 +1,20 @@
+{
+  "entry\\src\\main\\ets\\entryability\\EntryAbility.ets": [
+    "If"
+  ],
+  "entry\\src\\main\\ets\\pages\\Index.ets": [
+    "Scroll",
+    "Column",
+    "Row",
+    "Text",
+    "Blank",
+    "Stack",
+    "Rect",
+    "ForEach",
+    "Button",
+    "Grid",
+    "GridItem",
+    "Circle",
+    "If"
+  ]
+}
